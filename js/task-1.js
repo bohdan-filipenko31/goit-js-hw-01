@@ -2,8 +2,8 @@
 
 
 function makeTransaction(quantity, pricePerDroid) {
-  const total = quantity * pricePerDroid ;
-  const result = `You ordered ${quantity} droids worth ${total}` ;
+  const totalPrice = quantity * pricePerDroid ;
+  const result = `You ordered ${quantity} droids worth ${totalPrice} credits!` ;
 
   return result;
 }
