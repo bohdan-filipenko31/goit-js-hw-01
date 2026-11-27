@@ -3,11 +3,11 @@
 
 function makeTransaction(quantity, pricePerDroid) {
   const total = quantity * pricePerDroid ;
-  const result = `quantity: ${total}` ;
+  const result = `You ordered ${quantity} droids worth ${total}` ;
 
   return result;
 }
 
-console.log(makeTransaction(3, 450));
-console.log(makeTransaction(9, 345));
-console.log(makeTransaction(10,124))
+console.log(makeTransaction(5, 3000));
+console.log(makeTransaction(3, 1000));
+console.log(makeTransaction(10,500));
